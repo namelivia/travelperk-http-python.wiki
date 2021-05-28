@@ -3,7 +3,7 @@
 
 Given the origin, destination, and a `Carbon` date, this function will fetch the travel restrictions between the two locations at the specific date.
 ```python
-travelperk.travel_safe().travel_safe().travel_restrictions(
+travelperk.travelsafe().travelsafe().travel_restrictions(
   'ES',
   'FR',
   'country_code',
@@ -17,7 +17,7 @@ travelperk.travel_safe().travel_safe().travel_restrictions(
 
 Given the location this function will fetch the local guidelines summary for that location.
 ```python
-travelperk.travel_safe().travel_safe().local_summary('ES', 'country_code')
+travelperk.travelsafe().travelsafe().local_summary('ES', 'country_code')
 ```
 
 ## Get airline safety measures
@@ -25,7 +25,7 @@ travelperk.travel_safe().travel_safe().local_summary('ES', 'country_code')
 
 Given the iata code for the airline this function will fetch the safety measures for that airline.
 ```python
-webhook = travelperk.travel_safe().travel_safe().airline_safety_measures('LH')
+webhook = travelperk.travelsafe().travelsafe().airline_safety_measures('LH')
 ```
 
 
@@ -33,5 +33,5 @@ webhook = travelperk.travel_safe().travel_safe().airline_safety_measures('LH')
 
 Will return all possible location types.
 ```python
-travelperk.travel_safe().travel_safe().location_types()
+travelperk.travelsafe().travelsafe().location_types()
 ```
