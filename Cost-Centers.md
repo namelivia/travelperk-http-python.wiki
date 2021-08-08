@@ -6,6 +6,15 @@ This function will return the list of all cost centers.
 travelperk.cost_centers().cost_centers().all()
 ```
 
+## Creating a cost center
+[Creating a cost center reference on the official TravelPerk documentation](https://developers.travelperk.com/reference#creation-of-a-cost-center).
+
+This function will create a cost center with the provided name.
+```php
+travelperk.cost_centers.cost_centers.create('your-new-cost-center-name')
+```
+
+
 ## Details of a cost center
 [Details of a cost center reference on the official TravelPerk documentation](https://developers.travelperk.com/reference#details-of-a-cost-center).
 
