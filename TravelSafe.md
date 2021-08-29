@@ -25,7 +25,7 @@ travelperk.travelsafe().travelsafe().local_summary('ES', 'country_code')
 
 Given the iata code for the airline this function will fetch the safety measures for that airline.
 ```python
-webhook = travelperk.travelsafe().travelsafe().airline_safety_measures('LH')
+travelperk.travelsafe().travelsafe().airline_safety_measures('LH')
 ```
 
 
