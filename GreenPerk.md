@@ -7,7 +7,7 @@ travelperk.greenperk().greenperk().flight_ermissions(
   'ES',
   'FR',
   'economy',
-  'LHR',
+  'LHR'
 )
 ```
 
