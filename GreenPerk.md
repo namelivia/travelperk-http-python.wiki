@@ -4,10 +4,10 @@
 This function will return the carbon emissions for a flight.
 ```python
 travelperk.greenperk().greenperk().flight_emissions(
-  'ES',
-  'FR',
+  'BCN',
+  'LHR',
   'economy',
-  'LHR'
+  'BA'
 )
 ```
 
