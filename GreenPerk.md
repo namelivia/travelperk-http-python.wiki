@@ -17,10 +17,9 @@ travelperk.greenperk().greenperk().flight_ermissions(
 This function will return the carbon emissions for a train.
 ```python
 travelperk.greenperk().greenperk().train_ermissions(
-  'ES',
-  'FR',
-  'economy',
-  'LHR',
+  'c44ba069-4109-4b40-815c-bf519c2c2844',
+  '637d125e-9d00-478a-822c-e60c6e219227',
+  'eurostar'
 )
 ```
 
@@ -29,12 +28,7 @@ travelperk.greenperk().greenperk().train_ermissions(
 
 This function will return the carbon emissions for a car.
 ```python
-travelperk.greenperk().greenperk().car_ermissions(
-  'ES',
-  'FR',
-  'economy',
-  'LHR',
-)
+travelperk.greenperk().greenperk().car_ermissions('MCFD', 2, 100)
 ```
 
 ## Get hotel emissions
@@ -42,10 +36,5 @@ travelperk.greenperk().greenperk().car_ermissions(
 
 This function will return the carbon emissions for a hotel.
 ```python
-travelperk.greenperk().greenperk().hotel_ermissions(
-  'ES',
-  'FR',
-  'economy',
-  'LHR',
-)
+travelperk.greenperk().greenperk().hotel_ermissions('ES', 2)
 ```
